@@ -7,14 +7,38 @@
     <link rel="stylesheet" href="{{ asset('css/estilos.css') }}">
 </head>
 <header>
+    <h1>ACERCA DE:</h1>
     @include('partials.navbar')
 </header>
 <body>
     <div class = 'container'>
         <div>
-            <h1 style = 'color: white;'>ACERCA DE:</h1>
             <pre style = 'color: white;'>
 ¡Hola! Bienvenido a la seccion de 'Acerca de' donde... ehh... sabras acerca de la pagina... :P
+
+Esta pagina fue creada con el framework Laravel, usando lenguajes como html, php, y css para los
+estilos, la mayoria de la informacion fue sacada de sitios web confiables y de encuestas hechas
+a varias personas con el fin de sacar la opinion personal sobre el tema.
+
+Pagina diseñada por: Mathias Fernando López Lozano
+Fecha de inicio: 12/11/26
+Fecha de terminacion: (indefinida de momento)
+Lapzo de diseño: (Indefinido de momento)
+Fecha de ultima actualización: 23/11/26
+Version: 1.5v
+
+© Todos los derechos reservados.
+
+
+
+
+
+
+
+
+
+
+
 
             </pre>
             <a href="https://www.youtube.com/watch?v=2KI1mQAbR2k">
