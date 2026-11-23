@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STELLAR-NATURE</title>
+    <link rel="stylesheet" href="{{ asset('css/estilos.css') }}">
+    <link rel="icon" type="image/x-icon" href="{{ asset('imagenes/L.jpg') }}">
+</head>
+<body>
+    <header>
+        <h1>STELLAR NATURE</h1>
+        <!--<iframe src="{{ asset('css/navbar.php') }}" style = 'width: 100%; height: 43px; display: block; position: sticky; z-index: 1000;'></iframe>-->
+        @include('partials.navbar')
+    </header>
+    <div class = 'container'>
+        <div>
+            <pre>
+<h3>INTRODUCCION:</h3>
+¡Bienvenido! En esta pagina abordaremos un tema muy importante para el ambiente y para nosotros,
+"La Reforestación",
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </pre>
+        </div>
+    </div>
+</html>

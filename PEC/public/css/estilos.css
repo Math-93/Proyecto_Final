@@ -1,0 +1,40 @@
+header{
+    text-align: center;
+    background-color: rgba(12, 139, 0, 0.555);
+    height: auto;
+    margin: 4px;
+}
+body{
+    padding: 0%;
+    margin: 0%;
+    background: url('/imagenes/Ref.jpg') no-repeat center / cover;
+    background-color: black;
+}
+h1{
+    color: black;
+    font-size: 50px;
+}
+.container{
+    display: flex;
+}
+.container div{
+    background-color: rgba(0, 0, 0, 0.685);
+    width: 100%;
+    margin: 8px;
+    text-align: center;
+}
+button{
+    background-color: rgba(12, 139, 0, 0.555);
+    text-align: center;
+    color: black;
+    cursor: pointer;
+    font-size: medium;
+}
+img{
+    border-radius: 15px;
+}
+
+pre{
+    color: white;
+    font-size: 18px;
+}
