@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STELLAR-NATURE: Soluciones</title>
+    <link rel="stylesheet" href="{{ asset('css/estilos.css') }}">
+    <link rel="icon" type="image/x-icon" href="{{ asset('imagenes/L.jpg') }}">
+</head>
+<body>
+    <header>
+        <h1>STELLAR NATURE</h1>
+        @include('partials.navbar')
+    </header>
+</body>
+</html>

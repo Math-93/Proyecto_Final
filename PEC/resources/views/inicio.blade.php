@@ -18,10 +18,14 @@
             <pre>
 <h3>INTRODUCCION:</h3>
 ¡Bienvenido! En esta pagina abordaremos un tema muy importante para el ambiente y para nosotros,
-"La Reforestación", 
+"La Reforestación", una actividad magnífica... El problema es que no es muy practicada... Pero
+<strong>TU</strong> puedes ser la diferencia, puedes ayudar a que esta actividad sea practicada.
 
+Y no necesitas saber mucho para hacerlo, ademas aqui te ayudaremos! Para que entiendas el problema
+que esta sucediendo, sepas como ayudar y que hacer para ayudar. De paso te explicaremos sobre una
+preblematica del CBTA35, que es el tema principal de la pagina.
 
-
+Ahora 
 
 
 
