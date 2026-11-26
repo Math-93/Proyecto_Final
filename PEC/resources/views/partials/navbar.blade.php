@@ -2,7 +2,7 @@
     <a href="{{ url('/') }}">
         <button><strong>INICIO</strong></button>
     <a href="{{ url('/problema') }}">
-        <button><strong>PROBLEMA</strong></button>
+        <button><strong>INFO. Y PROBLEMA</strong></button>
     </a>
     <a href="{{ url('/solucion') }}">
         <button><strong>SOLUCIONES</strong></button>
@@ -15,5 +15,8 @@
     </a>
     <a href="{{ url('/acerca-de') }}">
         <button><strong>ACERCA DE</strong></button>
+    </a>
+    <a href="{{ url('/referencias') }}">
+        <button><strong>REFERENCIAS</strong></button>
     </a>
 </nav>

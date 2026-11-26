@@ -29,3 +29,7 @@ Route::get('/acerca-de', function () {
 Route::get('/sopa-de-letras', function () {
     return view('s_d_l');
 });
+
+Route::get('/referencias', function () {
+    return view('referencias');
+});

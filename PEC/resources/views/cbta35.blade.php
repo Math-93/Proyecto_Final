@@ -12,6 +12,16 @@
         <h1>STELLAR NATURE</h1>
         @include('partials.navbar')
     </header>
+    <div class = 'container'>
+        <div>
+            <pre>
+                
+            </pre>
+        </div>
+        <div>
+
+        </div>
+    </div>
 </body>
 </body>
 </html>
