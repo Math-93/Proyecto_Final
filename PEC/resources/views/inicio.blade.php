@@ -7,14 +7,13 @@
     <link rel="stylesheet" href="{{ asset('css/estilos.css') }}">
     <link rel="icon" type="image/x-icon" href="{{ asset('imagenes/L.jpg') }}">
     <style>
-        h3{
+        h3,{
             font-size: 25px;
             color: white;
         }
         pre{
             font-size: 20px;
         }
-        
     </style>
 </head>
 <body>

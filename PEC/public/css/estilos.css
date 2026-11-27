@@ -3,9 +3,14 @@ header{
     background-color: rgba(12, 139, 0, 0.555);
     height: auto;
     margin: 4px;
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
 }
 body{
-    padding: 0%;
+    padding-top: 0.1px;
     margin: 0%;
     background: url('/imagenes/Ref.jpg') no-repeat center / cover;
     background-color: black;
@@ -33,8 +38,65 @@ button{
 img{
     border-radius: 15px;
 }
-
 pre{
     color: white;
     font-size: 18px;
+}
+@media screen and (max-width: 900px) {
+    body {
+        padding-top: 150px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .container {
+        flex-wrap: wrap;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    pre {
+        white-space: pre-wrap;
+        word-wrap: break-word;
+    }
+}
+
+/* Celulares (hasta 600px) */
+@media screen and (max-width: auto) {
+    header {
+        margin: 0;
+        padding: 5px;
+    }
+
+    body {
+        padding-top: 190px;
+    }
+
+    h1 {
+        font-size: 26px;
+        margin: 5px 0;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .container div {
+        width: auto;
+        margin: 8px 10px;
+    }
+
+    button {
+        font-size: small;
+        margin: 2px;
+    }
+
+    pre {
+        font-size: 14px;
+    }
 }

@@ -1,4 +1,4 @@
-<nav class="navbar" style = 'width: 100%; height: 43px; display: block; position: sticky; top: 0; z-index: 1000;'>
+<nav class="navbar">
     <a href="{{ url('/') }}">
         <button><strong>INICIO</strong></button>
     <a href="{{ url('/problema') }}">

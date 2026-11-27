@@ -33,7 +33,7 @@ el deterioro del planeta.
         </div>
         <div>
             <br>
-            <img src="{{ asset('imagenes/Ref_1.jpg') }}" alt="" width="488px" height="320px">
+            <img src="{{ asset('imagenes/Ref_1.jpg') }}" alt="" width="480px" height="320px">
         </div>
     </div>
     <div class = "container">
@@ -63,7 +63,7 @@ adecuado en ese caso sería forestación. Dentro de la reforestación
     </div>
     <div class = "container">
         <div>
-            <h2>=========================================================================================</h2>
+            <h2>========================================================================================</h2>
             <h2>¿PORQUE ES IMPORTANTE?</h2>
             <pre style = "text-align: justify;">
  • Refuerza las barreras forestales: Los árboles son una barrera natural ante ciclones y tormentas, pues el viento pierde
@@ -86,12 +86,12 @@ adecuado en ese caso sería forestación. Dentro de la reforestación
  una fuerza de empuje que revive los ecosistemas. De este modo, se les da hogar y protección a la fauna local y, a su
  vez, atraen polinizadores (como abejas), lo cual es muy beneficioso para la naturaleza.
             </pre>
-            <h2>=========================================================================================</h2>
+            <h2>========================================================================================</h2>
         </div>
     </div>
     <div class = "container">
         <div>
-            <h2>=========================================================================================</h2>
+            <h2>========================================================================================</h2>
             <h1 style="color: white;">Problema de la deforestción</h1>
             <pre>
  Para saber la problematica hay que saber que es la <strong>deforestación:</strong>
@@ -104,14 +104,41 @@ adecuado en ese caso sería forestación. Dentro de la reforestación
  del planeta. Afecta el hábitat de millones de especies y tiene un gran impacto en el deterioro de los suelos y en
  procesos derivados, como la desertificación y las inundaciones.
             </pre>
-            <h2>=========================================================================================</h2>
+            <h2>========================================================================================</h2>
+        </div>
     </div>
     <div class = "container">
         <div>
-
+            <h2>==========================================================</h2>
+            <h1 style="color: white;">Causas de la deforestación</h1>
+            <pre>
+Entre las principales causas de la deforestación se encuentra la agricultura
+comercial. La expansión de tierras agrícolas, especialmente para el cultivo
+de soja, palma de aceite y otros productos, es una de las principales razones
+detrás de la pérdida de bosques en América Latina. La ganadería también
+desempeña un papel crucial, ya que grandes extensiones de bosques son taladas
+para crear pastizales para el ganado, especialmente en países como Brasil y
+Argentina. Además, la minería y la urbanización contribuyen significativamente
+a la deforestación, ya que la extracción de recursos minerales y el
+crecimiento urbano requieren la intervención de áreas forestales. 
+            </pre>
         </div>
         <div>
-            
+            <img src="{{ asset('imagenes/Def_1.jpg') }}" alt="" width="415px" height="320px">
+        </div>
+    </div>
+    <div class = "container">
+        <div>
+            <h2>==========================================================</h2>
+            <h1 style="color: white;">Impactos de la deforestación</h1>
+            <pre>
+La deforestación tiene múltiples consecuencias negativas. En primer lugar, contribuye significativamente al cambio climático. Los bosques actúan como sumideros de carbono, absorbiendo CO2 de la atmósfera. Cuando estos bosques son talados, el carbono almacenado se libera, aumentando los niveles de gases de efecto invernadero y exacerbando el calentamiento global.  
+
+Además, la pérdida de bosques resulta en una disminución de la biodiversidad. Los bosques albergan a numerosas especies de flora y fauna, muchas de las cuales son endémicas y no pueden sobrevivir fuera de su hábitat natural. La deforestación también degrada el suelo, haciéndolo más susceptible a la erosión, lo que afecta su fertilidad y puede provocar deslizamientos de tierra. 
+            </pre>
+        </div>
+        <div>
+            <img src="{{ asset('imagenes/Def_1.jpg') }}" alt="" width="415px" height="320px">
         </div>
     </div>
 </body>
