@@ -25,7 +25,7 @@
     <div class = 'container'>
         <div>
 <h2 style = 'color: white;'>================================================================================</h2>
-<h3>INTRODUCCION:</h3>
+<h3 style = 'color: white;'>INTRODUCCION:</h3>
 <h2 style = 'color: white;'>================================================================================</h2>
             <pre>
 ¡Bienvenido! En esta pagina abordaremos un tema muy importante para el ambiente y para nosotros,

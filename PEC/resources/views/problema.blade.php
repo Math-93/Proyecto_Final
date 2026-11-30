@@ -122,8 +122,10 @@ Argentina. Además, la minería y la urbanización contribuyen significativament
 a la deforestación, ya que la extracción de recursos minerales y el
 crecimiento urbano requieren la intervención de áreas forestales. 
             </pre>
+            <h2>==========================================================</h2>
         </div>
         <div>
+            <br><br><br><br>
             <img src="{{ asset('imagenes/Def_1.jpg') }}" alt="" width="415px" height="320px">
         </div>
     </div>
@@ -132,13 +134,23 @@ crecimiento urbano requieren la intervención de áreas forestales.
             <h2>==========================================================</h2>
             <h1 style="color: white;">Impactos de la deforestación</h1>
             <pre>
-La deforestación tiene múltiples consecuencias negativas. En primer lugar, contribuye significativamente al cambio climático. Los bosques actúan como sumideros de carbono, absorbiendo CO2 de la atmósfera. Cuando estos bosques son talados, el carbono almacenado se libera, aumentando los niveles de gases de efecto invernadero y exacerbando el calentamiento global.  
+La deforestación tiene múltiples consecuencias negativas. En primer lugar,
+contribuye significativamente al cambio climático. Los bosques actúan como
+sumideros de carbono, absorbiendo CO2 de la atmósfera. Cuando estos bosques
+son talados, el carbono almacenado se libera, aumentando los niveles de
+gases de efecto invernadero y exacerbando el calentamiento global.  
 
-Además, la pérdida de bosques resulta en una disminución de la biodiversidad. Los bosques albergan a numerosas especies de flora y fauna, muchas de las cuales son endémicas y no pueden sobrevivir fuera de su hábitat natural. La deforestación también degrada el suelo, haciéndolo más susceptible a la erosión, lo que afecta su fertilidad y puede provocar deslizamientos de tierra. 
+Además, la pérdida de bosques resulta en una disminución de la biodiversidad.
+Los bosques albergan a numerosas especies de flora y fauna, muchas de las
+cuales son endémicas y no pueden sobrevivir fuera de su hábitat natural. La
+deforestación también degrada el suelo, haciéndolo más susceptible a la
+erosión, lo que afecta su fertilidad y puede provocar deslizamientos de tierra. 
             </pre>
+            <h2>==========================================================</h2>
         </div>
         <div>
-            <img src="{{ asset('imagenes/Def_1.jpg') }}" alt="" width="415px" height="320px">
+            <br><br><br><br>
+            <img src="{{ asset('imagenes/Def_2.jpg') }}" alt="" width="415px" height="320px">
         </div>
     </div>
 </body>

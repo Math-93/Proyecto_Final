@@ -1,6 +1,6 @@
 header{
     text-align: center;
-    background-color: rgba(12, 139, 0, 0.555);
+    background-color: rgb(12, 139, 0);
     height: auto;
     margin: 4px;
     position: sticky;
@@ -29,7 +29,7 @@ h1{
     text-align: center;
 }
 button{
-    background-color: rgba(12, 139, 0, 0.555);
+    background-color: rgb(12, 139, 0);
     text-align: center;
     color: black;
     cursor: pointer;

@@ -21,7 +21,7 @@
         <div>
             <pre>
 <strong>1.- Reforestación: Iberdrola</strong>
-<a style="color: white;" href="https://www.iberdrola.com/sostenibilidad/que-es-reforestacion">https://www.iberdrola.com/sostenibilidad/que-es-reforestacion</a>
+<a style="color: white;" href="https://www.iberdrola.com/sostenibilidad/que-es-reforestacion" target="_blank">https://www.iberdrola.com/sostenibilidad/que-es-reforestacion</a>
             </pre>
         </div>
     </div>
@@ -29,7 +29,7 @@
         <div>
             <pre>
 <strong>2.- WWF México</strong>
-<a style = "color: white;" href="https://www.wwf.org.mx/?389690/que-es-la-deforestacion">https://www.wwf.org.mx/?389690/que-es-la-deforestacion</a>
+<a style = "color: white;" href="https://www.wwf.org.mx/?389690/que-es-la-deforestacion" target="_blank">https://www.wwf.org.mx/?389690/que-es-la-deforestacion</a>
             </pre>
         </div>
     </div>
@@ -37,7 +37,7 @@
         <div>
             <pre>
 <strong>3.- Concepto.de</strong>
-<a style = "color: white;" href="https://concepto.de/deforestacion/">https://concepto.de/deforestacion/</a>
+<a style = "color: white;" href="https://concepto.de/deforestacion/" target="_blank">https://concepto.de/deforestacion/</a>
             </pre>
         </div>
     </div>
@@ -45,7 +45,7 @@
         <div>
             <pre>
 <strong>4.- Proyecto Mesoamerica</strong>
-<a style = "color: white;" href="https://rmgir.proyectomesoamerica.org/PDFMunicipales/2011/vr_15122_AR_Valle_Chalco.pdf">https://rmgir.proyectomesoamerica.org/PDFMunicipales/2011/vr_15122_AR_Valle_Chalco.pdf</a>
+<a style = "color: white;" href="https://rmgir.proyectomesoamerica.org/PDFMunicipales/2011/vr_15122_AR_Valle_Chalco.pdf" target="_blank">https://rmgir.proyectomesoamerica.org/PDFMunicipales/2011/vr_15122_AR_Valle_Chalco.pdf</a>
             </pre>
         </div>
     </div>

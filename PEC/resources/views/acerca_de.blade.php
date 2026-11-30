@@ -24,10 +24,10 @@ a varias personas con el fin de sacar la opinion personal sobre el tema.
 <h2>Pagina diseñada por:</h2><strong> Mathias Fernando López Lozano</strong>
 <strong>(Estudiante del CBTA35)</strong>
 <h2>Fecha de inicio:</h2><strong> 12/11/26</strong>
-<h2>Fecha de terminacion:</h2><strong> (indefinida de momento)</strong>
-<h2>Lapzo de diseño:</h2><strong> (Indefinido de momento)</strong>
-<h2>Fecha de ultima actualización:</h2><strong> 26/11/26</strong>
-<h2>Version:</h2><strong> 1.5v</strong>
+<h2>Fecha de terminacion:</h2><strong> 30/11/26</strong>
+<h2>Lapzo de diseño:</h2><strong> 3 semanas</strong>
+<h2>Fecha de ultima actualización:</h2><strong> 30/11/26</strong>
+<h2>Version:</h2><strong> 1.6v</strong>
 
 <strong>© Todos los derechos reservados.</strong>
             </pre>
