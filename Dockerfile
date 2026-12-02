@@ -14,6 +14,12 @@ RUN npm run build
 FROM php:8.2-cli
 # ... (tus comandos apt-get y docker-php-ext-install quedan igual) ...
 
+# Instala dependencias necesarias del sistema (git y unzip suelen ser requeridos por Composer)
+RUN apt-get update && apt-get install -y git unzip
+
+# Copia Composer desde su imagen oficial
+COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
+
 WORKDIR /var/www/html
 
 # Cambia el primer punto (o composer.json) por PEC/
