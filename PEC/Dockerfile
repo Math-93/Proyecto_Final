@@ -1,31 +1,28 @@
-# --- ETAPA 1: Frontend (Node) ---
+
+# Etapa 1: Compilar CSS y JavaScript con Vite
 FROM node:22-alpine AS frontend
+
 WORKDIR /app
 
-# Cambia package*.json por PEC/package*.json
-COPY PEC/package*.json ./
+COPY package*.json ./
 RUN npm install
 
-# Cambia el primer punto por PEC/
-COPY PEC/ .
+COPY . .
 RUN npm run build
 
-# --- ETAPA 2: Backend (PHP) ---
+
+# Etapa 2: Preparar Laravel con PHP
 FROM php:8.2-cli
-# ... (tus comandos apt-get y docker-php-ext-install quedan igual) ...
 
-# Instala dependencias necesarias del sistema (git y unzip suelen ser requeridos por Composer)
-RUN apt-get update && apt-get install -y git unzip
+RUN apt-get update && apt-get install -y git unzip libzip-dev \
+    && docker-php-ext-install pdo_mysql zip \
+    && rm -rf /var/lib/apt/lists/*
 
-# Copia Composer desde su imagen oficial
-COPY --from=composer:latest /usr/bin/composer /usr/bin/composer
+COPY --from=composer:2 /usr/bin/composer /usr/bin/composer
 
 WORKDIR /var/www/html
 
-# Cambia el primer punto (o composer.json) por PEC/
-COPY PEC/ .
-
-# ... (el resto de tu Dockerfile con composer install y CMD queda igual) ...
+COPY . .
 
 RUN composer install --no-dev --optimize-autoloader --no-interaction
 
