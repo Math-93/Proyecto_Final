@@ -12,7 +12,7 @@ RUN npm run build
 
 
 # Etapa 2: Preparar Laravel con PHP
-FROM php:8.2-cli
+FROM php:8.3-cli
 
 RUN apt-get update && apt-get install -y git unzip libzip-dev \
     && docker-php-ext-install pdo_mysql zip \
